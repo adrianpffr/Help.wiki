@@ -1,26 +1,22 @@
 **Async Programming:**
 
 class Program
-
 {
 
-  static void Main(string[] args)
+    static void Main(string[] args)
 
-  {
+    {
 
-    Console.WriteLine(PrintToDisplay().Result);
+        Console.WriteLine(PrintToDisplay().Result);
 
-  }
+    }
 
-  static async Task<string> PrintToDisplay()
-
-  {
-
-    return await File.ReadAllTextAsync("TextFile.txt);
-
-  }
-
+    static async Task PrintToDisplay()
+    {
+        return await File.ReadAllTextAsync("TextFile.txt);
+    }
 }
+
 
 **TapEvent:**
 
